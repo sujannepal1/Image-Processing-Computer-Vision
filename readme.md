@@ -1,22 +1,6 @@
-# Topics to cover for Image Processing and Computer Vision
+# Codes, Papers and Experiments for Image Processing and Computer Vision
 
-## Low Level Vision
 
-- Measurements : Brightness, length
-- Enhancements : Image Inpainting, Seam Carving
-- Region segmentation
-- Features
+# Repo core principles:
 
-## Mid Level Vision
-
-- Reconstruction
-- Depth
-- Motion Estimation
-
-## High Level Vision
-
-- Category detection
-- Activity recognition
-- Deep understandings
-- Pose estimation
-
+-- Project naming is entirely in snake_case except for third party dependencies
