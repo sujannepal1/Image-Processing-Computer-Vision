@@ -3,3 +3,5 @@
 chicken-images
 .DS_Store
 test/
+runs/
+weights/
